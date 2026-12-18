@@ -1,0 +1,12 @@
+{
+    "validated_at":  "2026-12-18T21:26:58.7123079+08:00",
+    "status":  "passed",
+    "screening_records":  100,
+    "observation_records":  65,
+    "errors":  [
+
+               ],
+    "warnings":  [
+
+                 ]
+}

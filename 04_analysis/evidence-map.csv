@@ -1,0 +1,10 @@
+﻿route,label,count,share_percent,reviews,performance,environmental,economic,pretreatment,scale_reported,record_ids
+cross_route_reviews,跨路线综述与综合评价,13,20.0,9,10,13,8,4,1,SW0001;SW0004;SW0006;SW0007;SW0022;SW0025;SW0026;SW0039;SW0041;SW0051;SW0068;SW0078;SW0099
+road_and_geotechnical,道路与岩土工程,11,16.9,1,10,7,3,3,0,SW0005;SW0013;SW0014;SW0015;SW0034;SW0040;SW0042;SW0049;SW0053;SW0065;SW0077
+cementitious_materials,水泥与胶凝材料,10,15.4,1,10,5,3,2,0,SW0012;SW0019;SW0024;SW0031;SW0046;SW0056;SW0064;SW0076;SW0083;SW0084
+building_materials,建筑石膏与建材,8,12.3,1,6,6,1,1,0,SW0011;SW0018;SW0052;SW0055;SW0067;SW0075;SW0085;SW0092
+mine_backfill,矿山充填,8,12.3,0,8,8,3,3,0,SW0028;SW0029;SW0044;SW0045;SW0054;SW0060;SW0061;SW0063
+pretreatment_and_processing,预处理与热处理,7,10.8,3,6,5,1,4,0,SW0009;SW0016;SW0027;SW0030;SW0043;SW0048;SW0100
+elemental_and_bio_recovery,元素与生物回收,4,6.2,2,4,3,0,4,0,SW0017;SW0058;SW0059;SW0066
+environmental_materials,环境功能材料,3,4.6,0,3,3,1,2,0,SW0033;SW0090;SW0098
+polymer_composites,聚合物复合材料,1,1.5,0,1,1,0,1,0,SW0091

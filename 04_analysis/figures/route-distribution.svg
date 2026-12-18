@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 558" role="img">
+<style>
+text { font-family: 'Segoe UI','Microsoft YaHei',sans-serif; fill: #17201c; }
+.title { font-size: 24px; font-weight: 700; }
+.subtitle { font-size: 13px; fill: #69716c; }
+.label { font-size: 13px; font-weight: 600; }
+.value { font-size: 12px; font-weight: 700; fill: #34433c; }
+.track { fill: #e8ebe5; }
+.bar { fill: #1f7a68; }
+</style>
+<rect width="960" height="558" rx="18" fill="#fbfaf6"/>
+<text class="title" x="34" y="44">利用路线分布</text>
+<text class="subtitle" x="34" y="68">纳入的 65 篇磷石膏资源化文献；按主要路线分类</text>
+<text class="label" x="34" y="133">跨路线综述与综合评价</text>
+<rect class="track" x="300" y="117" width="570" height="22" rx="11"/>
+<rect class="bar" x="300" y="117" width="570.0" height="22" rx="11"/>
+<text class="value" x="882" y="133">13</text>
+<text class="label" x="34" y="175">道路与岩土工程</text>
+<rect class="track" x="300" y="159" width="570" height="22" rx="11"/>
+<rect class="bar" x="300" y="159" width="482.3" height="22" rx="11"/>
+<text class="value" x="882" y="175">11</text>
+<text class="label" x="34" y="217">水泥与胶凝材料</text>
+<rect class="track" x="300" y="201" width="570" height="22" rx="11"/>
+<rect class="bar" x="300" y="201" width="438.5" height="22" rx="11"/>
+<text class="value" x="882" y="217">10</text>
+<text class="label" x="34" y="259">建筑石膏与建材</text>
+<rect class="track" x="300" y="243" width="570" height="22" rx="11"/>
+<rect class="bar" x="300" y="243" width="350.8" height="22" rx="11"/>
+<text class="value" x="882" y="259">8</text>
+<text class="label" x="34" y="301">矿山充填</text>
+<rect class="track" x="300" y="285" width="570" height="22" rx="11"/>
+<rect class="bar" x="300" y="285" width="350.8" height="22" rx="11"/>
+<text class="value" x="882" y="301">8</text>
+<text class="label" x="34" y="343">预处理与热处理</text>
+<rect class="track" x="300" y="327" width="570" height="22" rx="11"/>
+<rect class="bar" x="300" y="327" width="306.9" height="22" rx="11"/>
+<text class="value" x="882" y="343">7</text>
+<text class="label" x="34" y="385">元素与生物回收</text>
+<rect class="track" x="300" y="369" width="570" height="22" rx="11"/>
+<rect class="bar" x="300" y="369" width="175.4" height="22" rx="11"/>
+<text class="value" x="882" y="385">4</text>
+<text class="label" x="34" y="427">环境功能材料</text>
+<rect class="track" x="300" y="411" width="570" height="22" rx="11"/>
+<rect class="bar" x="300" y="411" width="131.5" height="22" rx="11"/>
+<text class="value" x="882" y="427">3</text>
+<text class="label" x="34" y="469">聚合物复合材料</text>
+<rect class="track" x="300" y="453" width="570" height="22" rx="11"/>
+<rect class="bar" x="300" y="453" width="43.8" height="22" rx="11"/>
+<text class="value" x="882" y="469">1</text>
+</svg>

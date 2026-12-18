@@ -1,0 +1,28 @@
+{
+  "source": "NCBI PubMed E-utilities",
+  "database": "pubmed",
+  "search_date": "2026-12-18",
+  "date_range": {
+    "from": "2015-01-01",
+    "to": "2026-12-18"
+  },
+  "query": "phosphogypsum AND (utilization OR recycling OR cement OR construction OR building OR road OR backfill OR gypsum OR soil)",
+  "sort": "relevance",
+  "total_matching_records": 582,
+  "retrieved_records": 100,
+  "raw_file": "01_sources/pubmed_phosphogypsum.xml",
+  "api_endpoints": [
+    "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+    "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
+  ],
+  "record_fields": [
+    "PMID",
+    "title",
+    "authors",
+    "year",
+    "journal",
+    "DOI",
+    "abstract"
+  ],
+  "scope_note": "The top 100 relevance-ranked records were screened. This is a structured evidence map, not an exhaustive systematic review of all 582 matching records."
+}

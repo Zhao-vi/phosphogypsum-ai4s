@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" role="img">
+<style>
+text { font-family: 'Segoe UI','Microsoft YaHei',sans-serif; fill: #17201c; }
+.title { font-size: 24px; font-weight: 700; }
+.subtitle { font-size: 13px; fill: #69716c; }
+.axis { font-size: 11px; fill: #69716c; }
+.count { font-size: 12px; font-weight: 700; }
+.bar { fill: #1f7a68; }
+</style>
+<rect width="960" height="430" rx="18" fill="#fbfaf6"/>
+<text class="title" x="34" y="44">纳入文献的年度分布</text>
+<text class="subtitle" x="34" y="68">PubMed 检索前 100 条中纳入的 65 篇磷石膏资源化文献（2015–2026）</text>
+<line x1="64" y1="368.0" x2="926" y2="368.0" stroke="#e1e5df"/>
+<text class="axis" x="54" y="372.0" text-anchor="end">0</text>
+<line x1="64" y1="309.7" x2="926" y2="309.7" stroke="#e1e5df"/>
+<text class="axis" x="54" y="313.7" text-anchor="end">3</text>
+<line x1="64" y1="251.4" x2="926" y2="251.4" stroke="#e1e5df"/>
+<text class="axis" x="54" y="255.4" text-anchor="end">6</text>
+<line x1="64" y1="193.1" x2="926" y2="193.1" stroke="#e1e5df"/>
+<text class="axis" x="54" y="197.1" text-anchor="end">9</text>
+<line x1="64" y1="134.9" x2="926" y2="134.9" stroke="#e1e5df"/>
+<text class="axis" x="54" y="138.9" text-anchor="end">12</text>
+<rect class="bar" x="64.0" y="309.7" width="77.2" height="58.3" rx="6"/>
+<text class="count" x="102.6" y="302.7" text-anchor="middle">3</text>
+<text class="axis" x="102.6" y="399" text-anchor="middle">2017</text>
+<rect class="bar" x="151.2" y="368.0" width="77.2" height="0.0" rx="6"/>
+<text class="count" x="189.8" y="361.0" text-anchor="middle">0</text>
+<text class="axis" x="189.8" y="399" text-anchor="middle">2018</text>
+<rect class="bar" x="238.4" y="368.0" width="77.2" height="0.0" rx="6"/>
+<text class="count" x="277.0" y="361.0" text-anchor="middle">0</text>
+<text class="axis" x="277.0" y="399" text-anchor="middle">2019</text>
+<rect class="bar" x="325.6" y="348.6" width="77.2" height="19.4" rx="6"/>
+<text class="count" x="364.2" y="341.6" text-anchor="middle">1</text>
+<text class="axis" x="364.2" y="399" text-anchor="middle">2020</text>
+<rect class="bar" x="412.8" y="348.6" width="77.2" height="19.4" rx="6"/>
+<text class="count" x="451.4" y="341.6" text-anchor="middle">1</text>
+<text class="axis" x="451.4" y="399" text-anchor="middle">2021</text>
+<rect class="bar" x="500.0" y="96.0" width="77.2" height="272.0" rx="6"/>
+<text class="count" x="538.6" y="89.0" text-anchor="middle">14</text>
+<text class="axis" x="538.6" y="399" text-anchor="middle">2022</text>
+<rect class="bar" x="587.2" y="96.0" width="77.2" height="272.0" rx="6"/>
+<text class="count" x="625.8" y="89.0" text-anchor="middle">14</text>
+<text class="axis" x="625.8" y="399" text-anchor="middle">2023</text>
+<rect class="bar" x="674.4" y="115.4" width="77.2" height="252.6" rx="6"/>
+<text class="count" x="713.0" y="108.4" text-anchor="middle">13</text>
+<text class="axis" x="713.0" y="399" text-anchor="middle">2024</text>
+<rect class="bar" x="761.6" y="154.3" width="77.2" height="213.7" rx="6"/>
+<text class="count" x="800.2" y="147.3" text-anchor="middle">11</text>
+<text class="axis" x="800.2" y="399" text-anchor="middle">2025</text>
+<rect class="bar" x="848.8" y="212.6" width="77.2" height="155.4" rx="6"/>
+<text class="count" x="887.4" y="205.6" text-anchor="middle">8</text>
+<text class="axis" x="887.4" y="399" text-anchor="middle">2026</text>
+</svg>
